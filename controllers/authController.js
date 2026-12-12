@@ -6,7 +6,8 @@ const { OAuth2Client } = require("google-auth-library");
 // Google OAuth Client (Fallback mein aapki Client ID bhi daal di hai taaki .env miss hone par bhi chale)
 const GOOGLE_CLIENT_ID =
     process.env.GOOGLE_CLIENT_ID ||
-    "488520859951-q0jgirdek0ii4kq2s65jjir09d1qno6n.apps.googleusercontent.com";
+    "488520859051-q0jgirdek0ii4kq2s65jjin09d1qno6n.apps.googleusercontent.com"; // 👈 Yahan bhi '0' kar dijiye!
+
 
 const client = new OAuth2Client(GOOGLE_CLIENT_ID);
 
