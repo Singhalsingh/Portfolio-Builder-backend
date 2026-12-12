@@ -39,6 +39,12 @@ const resumeSchema = new mongoose.Schema(
     projectlinks: { type: String, default: "" },
     linkedin: { type: String, default: "" },
     github: { type: String, default: "" },
+
+    // 🚀 NEW: Added Certifications field
+    certfications: { type: String, default: "" },
+
+    // 🚀 NEW: Added Leadership & Achievements field
+    leadership: { type: String, default: "" },
   },
   { timestamps: true }
 );
